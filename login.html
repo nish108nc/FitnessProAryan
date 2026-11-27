@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <style>
+        .menubar {
+            background-color: black;
+            width: 100%;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+
+        a:hover {
+            border: 1px solid white;
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="menubar">
+        <table width="100%">
+            <tr>
+                <th><a href="home.html">HOME</a></th>
+                <th><a href="about.html">ABOUT</a></th>
+                <th><a href="register.html">REGISTER</a></th>
+                <th><a href="login.html">LOGIN</a></th>
+                <th><a href="contact.html">CONTACT</a></th>
+                <th><a href="product.html">PRODUCT</a></th>
+                <th><a href="admin.html">ADMIN</a></th>
+            </tr>
+            
+        </table>
+    </div>
+
+    <table border="1" align="center" width="580" cellpadding="20" cellspacing="0">
+        <form action="Home.Html" method="get">
+            <h2>Login</h2>
+            <tr>
+                <td>
+                    <div class="row">
+                        <label>Email:</label>
+                        <input type="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="row">
+                        <label>Password:</label>
+                        <input type="password" name="pass" placeholder="Enter password" pattern="12345"
+                            title="Password incorrect! Aadi registration kra." required>
+                    </div>
+
+                    <div class="btns">
+                        <input type="submit" value="Login">
+                    </div>
+
+                    <div class="link">
+                        Don't have an account? <a href="register.html">Register Here </a>
+                        <tr>
+                            <a href="register.html">Register Here</a>
+                        </tr>
+                    </div>
+
+            <tr>
+                <td>
+        </form>
+
+    </table>
+</body>
+
+</html>
